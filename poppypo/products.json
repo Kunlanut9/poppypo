@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Body Mist Fresh เล็ก 30ml",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "สเปรย์น้ำหอมขนาดพกพาที่มอบความหอมโปร่งสะอาดให้คุณเติมความสดชื่นได้ทุกที่ทุกเวลา"
+  },
+  {
+    "id": 2,
+    "name": "Body Mist Fresh ใหญ่ 100ml",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "สเปรย์น้ำหอมขวดใหญ่สำหรับใช้ประจำวัน มอบความรู้สึกเบาสบายและตื่นตัวตลอดทั้งวัน"
+  },
+  {
+    "id": 3,
+    "name": "Body Mist Sweet เล็ก 30ml",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "สเปรย์น้ำหอมขนาดทดลองที่แต่งแต้มกลิ่นหวานละมุนอ่อนโยนให้คุณพกพาความน่ารักไปได้ทุกที่"
+  },
+  {
+    "id": 4,
+    "name": "Body Mist Sweet ใหญ่ 100ml",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "สเปรย์น้ำหอมขวดใหญ่กลิ่นหวานแผ่วเบา ช่วยสร้างบรรยากาศอบอุ่นและสบายใจในทุกวัน"
+  },
+  {
+    "id": 5,
+    "name": "Body Mist Confident เล็ก 30ml",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "สเปรย์น้ำหอมไซส์กะทัดรัดที่ช่วยเสริมภาพลักษณ์ให้ดูสะอาดและมั่นใจก่อนพบปะผู้คน"
+  },
+  {
+    "id": 6,
+    "name": "Body Mist Confident ใหญ่ 100ml",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "สเปรย์น้ำหอมขวดใหญ่กลิ่นสุขุมนุ่มลึก เพื่อบุคลิกที่ดูดีและน่าเชื่อถือในทุกโอกาส"
+  },
+  {
+    "id": 7,
+    "name": "Body Mist Romance เล็ก 30ml",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "สเปรย์น้ำหอมขนาดพกพาที่เผยเสน่ห์ความหอมหวานอบอุ่นชวนหลงใหลได้ในพริบตา"
+  },
+  {
+    "id": 8,
+    "name": "Body Mist Romance ใหญ่ 100ml",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "สเปรย์น้ำหอมขวดใหญ่กลิ่นโรแมนติกมีมิติ ที่ช่วยสร้างความประทับใจไม่รู้ลืม"
+  },
+  {
+    "id": 9,
+    "name": "Roll-on Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "ขนาดมาตรฐาน",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "โรลออนระงับกลิ่นกายสูตรหอมโปร่งสะอาด มอบความมั่นใจและเบาสบายผิวตลอดวัน"
+  },
+  {
+    "id": 10,
+    "name": "Roll-on Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "ขนาดมาตรฐาน",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "โรลออนระงับกลิ่นกายกลิ่นหวานละมุนอ่อนโยน ที่ช่วยดูแลผิวใต้วงแขนให้หอมน่ารักอย่างเป็นธรรมชาติ"
+  }
+]
